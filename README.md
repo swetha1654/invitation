@@ -15,6 +15,8 @@ A digital wedding invitation built with React, TypeScript, and Vite.
 | Event        | Date & Time                                                  | Venue                              |
 | ------------ | ------------------------------------------------------------ | ---------------------------------- |
 | 🌻 Haldi     | Sun, 29 Nov 2026 · 10 AM – 3 PM                              | The backyard, Farmhouse Collective |
+| 🪔 Devarasamaradhane | Thu, 3 Dec 2026 · 9:30 AM | 313, SMR Vinay Harmony, Banaswadi Main Road |
+| 🌿 Mehendi | Thu, 3 Dec 2026 · 3 PM | 313, SMR Vinay Harmony, Banaswadi Main Road |
 | 🪔 Varapooje | Sat, 5 Dec 2026 · 11 AM                                      | Sindhoor Convention Hall, JP Nagar |
 | 🎶 Sangeeth  | Sat, 5 Dec 2026 · 5 PM                                       | Sindhoor Convention Hall, JP Nagar |
 | 🕉️ Muhurtham | Sun, 6 Dec 2026 · Oonjal Ceremony 6:30 AM, Muhurtham 8:44 AM | Sindhoor Convention Hall, JP Nagar |
@@ -45,7 +47,7 @@ src/
 
 ## 🎟️ Guest Tiers
 
-Each guest group is given a unique hash token that decides which events they see (e.g. all events, no Haldi, core events only, or just Muhurtham + Reception). Tiers and their tokens are defined in `src/data/events.ts`.
+Each guest group is given a unique hash token that decides which events they see (e.g. all events, no Haldi, core events only, or just Muhurtham + Reception). Tiers and their tokens are defined in `src/data/events.ts`. For Devarasamaradhane and Mehendi on Dec 3 plus all Dec 5 and Dec 6 events (excluding Haldi), share the invitation URL with `#dec356`.
 
 ## 🛠 Local Development
 

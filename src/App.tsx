@@ -58,7 +58,9 @@ export default function App() {
   );
   const includesHaldi = events.some((e) => e.id === "haldi");
   const dateLabel = includesDecember3Events
-    ? "29th November, 3rd, 5th & 6th December 2026"
+    ? includesHaldi
+      ? "29th November, 3rd, 5th & 6th December 2026"
+      : "3rd, 5th & 6th December 2026"
     : includesHaldi
       ? "29th November, 5th & 6th December 2026"
       : events.every((e) => WEDDING_DAY_EVENT_IDS.has(e.id))
