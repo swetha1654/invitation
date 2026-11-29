@@ -158,7 +158,8 @@ export type GuestTier =
   | "muhurtham-reception"
   | "sangeeth-muhurtham-reception"
   | "no-varapooje"
-  | "dec-3";
+  | "dec-3"
+  | "dec-3-5-6";
 
 /**
  * Share the matching URL hash with each guest group:
@@ -169,6 +170,7 @@ export type GuestTier =
  *   Sangeeth + Muhurtham + Reception only →  …/invitation/#smr26
  *   No Varapooje      →  …/invitation/#hb3nx  (Haldi, Sangeeth, Muhurtham, Reception)
  *   All events, including Dec 3 →  …/invitation/#dec3
+ *   Dec 3, 5 & 6 events (no Haldi) →  …/invitation/#dec356
  */
 export const GUEST_TOKENS: Record<string, GuestTier> = {
   xk9mv: "all",
@@ -178,10 +180,13 @@ export const GUEST_TOKENS: Record<string, GuestTier> = {
   smr26: "sangeeth-muhurtham-reception",
   hb3nx: "no-varapooje",
   dec3: "dec-3",
+  dec356: "dec-3-5-6",
 };
 
 export function getEventsForTier(tier: GuestTier): WeddingEvent[] {
   if (tier === "dec-3") return ALL_EVENTS;
+  if (tier === "dec-3-5-6")
+    return ALL_EVENTS.filter((event) => event.id !== "haldi");
   if (tier === "no-haldi")
     return EXISTING_EVENTS.filter((e) => e.id !== "haldi");
   if (tier === "core")
